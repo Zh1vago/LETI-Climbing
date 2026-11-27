@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+.android-tools/
+.idea/
+**/build/
+local.properties
+*.iml
+*.jks
+*.p12
+/LETI-Climbing.apk
+/LETI-Climbing.zip
